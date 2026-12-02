@@ -207,8 +207,8 @@ window.mathflowExams["10B_0402"] = {
   "encrypted": false,
   "pinRequired": false,
   "watermark": true,
-  "startTime": "2026-12-02 19:30",
-  "endTime": "2026-12-02 19:30",
+  "startTime": "2026-12-02 19:35",
+  "endTime": "2026-12-02 19:50",
   "timeLimit": 10.0
 };
 window.mathflowData = window.mathflowExams["10B_0402"];
