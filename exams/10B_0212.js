@@ -206,9 +206,8 @@ window.mathflowExams["10B_0212"] = {
   "matrix": null,
   "encrypted": false,
   "pinRequired": false,
-  "watermark": true,
-  "startTime": "2026-12-02 19:35",
-  "endTime": "2026-12-02 19:50",
+  "watermark": false,
+  "startTime": "2026-12-02 20:05",
   "timeLimit": 10.0
 };
 window.mathflowData = window.mathflowExams["10B_0212"];
